@@ -53,7 +53,7 @@ const Slide02 = () => (
         stagger={0.08}
         className="text-1xl font-semibold tracking-tight tabular-nums"
         format={(n) => `${(n)}`}
-        style={{ fontSize: '130px' }}
+        style={{ fontSize: '110px' }}
       />
 
       <h1 style={{ lineHeight: 1.5 }}>Developers opened their <br/>wrapped this year</h1>

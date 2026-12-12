@@ -331,7 +331,7 @@ const SplitText = ({
       key={text}
       ref={ref}
       className={`split-parent ${className}`}
-      style={{ textAlign, overflow: clip ? 'hidden' : 'visible', display: 'inline-block', whiteSpace: 'normal', wordWrap: 'break-word', color, cursor: trigger === 'click' ? 'pointer' : undefined, visibility: ready ? undefined : 'hidden' }}
+      style={{ textAlign, overflow: 'visible', display: 'inline-block', whiteSpace: 'normal', wordWrap: 'break-word', color, cursor: trigger === 'click' ? 'pointer' : undefined, visibility: ready ? undefined : 'hidden' }}
     >
       {text}
     </Tag>
