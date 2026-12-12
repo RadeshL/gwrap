@@ -1,4 +1,5 @@
 import MagicRings from '../MagicRings'
+import { NumberTicker } from './be-ui-number-animation.jsx'
 
 const Slide02 = () => (
   <section
@@ -13,7 +14,6 @@ const Slide02 = () => (
       isolation: 'isolate',
     }}
   >
-    {/* Background */}
     <div
       style={{
         position: 'absolute',
@@ -31,7 +31,6 @@ const Slide02 = () => (
       />
     </div>
 
-    {/* Content */}
     <div
       style={{
         position: 'relative',
@@ -47,9 +46,17 @@ const Slide02 = () => (
         margin: '0 auto',
       }}
     >
-      <p>The people</p>
-      <p>8.4M</p>
-      <h2>developers opened their wrapped this year</h2>
+      <NumberTicker
+        value={402134}
+        startOnView={true}
+        duration={1.5}
+        stagger={0.08}
+        className="text-1xl font-semibold tracking-tight tabular-nums"
+        format={(n) => `${(n)}`}
+        style={{ fontSize: '130px' }}
+      />
+
+      <h1 style={{ lineHeight: 1.5 }}>Developers opened their <br/>wrapped this year</h1>
     </div>
   </section>
 )
